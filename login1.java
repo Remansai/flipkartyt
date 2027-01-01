@@ -2,5 +2,5 @@
 
 public class login
 {
-	Hello world
+	Nothing discount has cleared
 }
